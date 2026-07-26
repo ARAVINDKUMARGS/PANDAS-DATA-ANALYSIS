@@ -1,0 +1,15 @@
+AUTO-GENERATED INSIGHTS
+============================================================
+
+1. On average, students perform best in Math (72.8) and weakest in English (66.9).
+
+2. Study hours per day has a correlation of 0.83 with average score, suggesting a strong positive relationship between studying more and scoring higher.
+
+3. Attendance correlates with average score at 0.34, indicating that attendance is a meaningful predictor of performance.
+
+4. Average scores differ by 0.4 points between genders, with female students scoring slightly higher on average.
+
+5. Top 5 performers: Vihaan Das (97), Aisha Nair (96), Aisha Kapoor (96), Dev Kapoor (95), Nisha Iyer (95)
+
+6. 117 students (11.7%) have attendance below 70%, which may be worth flagging for academic support.
+
